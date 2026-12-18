@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "If you use The Payne in your research, please cite the paper below (preferred-citation)."
+title: "The Payne: Interpolate spectral models with neural networks"
+abstract: "The Payne determines stellar parameters and element abundances from observed spectra by fitting all labels simultaneously with neural-network emulators of self-consistent physical spectral models."
+authors:
+  - family-names: Ting
+    given-names: Yuan-Sen
+version: 1.2.0
+license: MIT
+repository-code: "https://github.com/tingyuansen/The_Payne"
+url: "https://ascl.net/2412.015"
+identifiers:
+  - type: other
+    value: "ascl:2412.015"
+    description: "Astrophysics Source Code Library entry"
+  - type: other
+    value: "2024ascl.soft12015T"
+    description: "ADS bibcode of the ASCL entry"
+keywords:
+  - astronomy
+  - stellar spectroscopy
+  - stellar abundances
+  - neural networks
+preferred-citation:
+  type: article
+  authors:
+    - family-names: Ting
+      given-names: Yuan-Sen
+    - family-names: Conroy
+      given-names: Charlie
+    - family-names: Rix
+      given-names: Hans-Walter
+    - family-names: Cargile
+      given-names: Phillip
+  title: "The Payne: Self-consistent ab initio Fitting of Stellar Spectra"
+  journal: "The Astrophysical Journal"
+  volume: 879
+  issue: 2
+  start: 69
+  year: 2019
+  month: 7
+  doi: "10.3847/1538-4357/ab2331"
+  url: "https://doi.org/10.3847/1538-4357/ab2331"

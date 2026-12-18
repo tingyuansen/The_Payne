@@ -1,4 +1,8 @@
 # The Payne
+
+[![ascl:2412.015](https://img.shields.io/badge/ascl-2412.015-blue.svg?colorB=262255)](https://ascl.net/2412.015)
+[![DOI](https://img.shields.io/badge/DOI-10.3847%2F1538--4357%2Fab2331-blue)](https://doi.org/10.3847/1538-4357/ab2331)
+
 Tools for interpolating spectral models with neural networks. This package uses neural networks to predict stellar spectra from stellar labels (effective temperature, surface gravity, chemical abundances, etc.) and fit observed spectra to determine stellar parameters.
 
 ## Table of Contents
@@ -264,7 +268,30 @@ The default model predicts 25 labels:
 **Solution**: This is just a warning. The code will automatically fall back to CPU. Training on CPU is much slower but will work for small datasets. For production training, use a system with CUDA-compatible GPU.
 
 ## Citing this code
-Please cite [Ting et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...879...69T/abstract) when using this code. The paper describes the method and its application to APOGEE spectra.
+Please cite [Ting et al. 2019, ApJ, 879, 69](https://doi.org/10.3847/1538-4357/ab2331) when using this code. The paper describes the method and its application to APOGEE spectra.
+
+```bibtex
+@ARTICLE{2019ApJ...879...69T,
+       author = {{Ting}, Yuan-Sen and {Conroy}, Charlie and {Rix}, Hans-Walter and {Cargile}, Phillip},
+        title = "{The Payne: Self-consistent ab initio Fitting of Stellar Spectra}",
+      journal = {\apj},
+     keywords = {methods: data analysis, stars: abundances, techniques: spectroscopic, Astrophysics - Solar and Stellar Astrophysics, Astrophysics - Astrophysics of Galaxies},
+         year = 2019,
+        month = jul,
+       volume = {879},
+       number = {2},
+          eid = {69},
+        pages = {69},
+          doi = {10.3847/1538-4357/ab2331},
+archivePrefix = {arXiv},
+       eprint = {1804.01530},
+ primaryClass = {astro-ph.SR},
+       adsurl = {https://scixplorer.org/abs/2019ApJ...879...69T},
+      adsnote = {Provided by the SAO/NASA Astrophysics Data System}
+}
+```
+
+The Payne is listed in the Astrophysics Source Code Library as [ascl:2412.015](https://ascl.net/2412.015). `CITATION.cff` has the same information in machine-readable form.
 
 ## Authors
 * [Yuan-Sen Ting](http://www.ysting.space) -- ting dot 74 at osu dot edu
@@ -272,4 +299,4 @@ Please cite [Ting et al. 2019](https://ui.adsabs.harvard.edu/abs/2019ApJ...879..
 ## License
 Copyright 2018 by Yuan-Sen Ting.
 
-This software is governed by the MIT License: In brief, you can use, distribute, and change this package as you please.
+This software is governed by the MIT License (see [LICENSE](LICENSE)): In brief, you can use, distribute, and change this package as you please.
